@@ -1,4 +1,4 @@
-# CHIMERA Baseline Template
+# OHSU-cedar CHIMERA Submission
 
 This repository contains the **submission** of the **OHSU-cedar** team to the [CHIMERA Challenge](https://chimera.grand-challenge.org/).  
 It build on the template of the  [chimera_baseline](https://github.com/nadieh/CHIMERA_minimal_baseline/tree/main) repository.
