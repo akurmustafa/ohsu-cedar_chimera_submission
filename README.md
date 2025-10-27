@@ -25,7 +25,7 @@ CHIMERA-prostate-survival task follows this structure:
 
 ---
 ## Notes
-The FTU classification model and final docker container is relatively large for tracking. You can use following public drive link to download 
+The FTU classification model and final docker container is relatively large for tracking. You can use following public drive links to download container and FTU classification model
 - [container image](https://drive.google.com/file/d/1OEUa-37x7e9vmOXD2eaNXveHEvoeiPHn/view?usp=sharing)
 - [FTU classification model](https://drive.google.com/file/d/1JHM7_cv7O3nQHHbaMDcsCfBQ1FqBYwXy/view?usp=sharing)
 
