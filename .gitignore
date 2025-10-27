@@ -1,0 +1,16 @@
+slurmlogs
+
+CHIMERA-prostate-survival/resources
+CHIMERA-prostate-survival/test
+# CHIMERA-prostate-survival/*.tar.gz
+CHIMERA-prostate-survival/algorithmmodel.tar.gz
+CHIMERA-prostate-survival/nmodel.tar.gz
+CHIMERA-prostate-survival/example-algorithm-prostate-cancer-biochemical-recurrence-prediction_2025-07-29 20-59-46.669644517 +0000 UTC.tar.gz
+CHIMERA-prostate-survival/example-algorithm-prostate-cancer-biochemical-recurrence-prediction_2025-07-31 00-29-10.491301202 +0000 UTC.tar.gz
+CHIMERA-prostate-survival/example-algorithm-prostate-cancer-biochemical-recurrence-prediction_2025-08-22 21-14-58.466516376 +0000 UTC.tar.gz
+CHIMERA-prostate-survival/model/ftu_model.pth
+CHIMERA-prostate-survival/model/c_index_model_old.pt
+
+REMINDER.md
+run_docker_job.sh
+save_docker_container.sh
