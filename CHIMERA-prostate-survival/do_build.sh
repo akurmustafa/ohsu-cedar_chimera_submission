@@ -3,6 +3,10 @@
 # Stop at first error
 set -e
 
+# Ensure storage tmp exists on host
+mkdir -p /tmp/akur/docker_storage/tmp
+chmod 700 /tmp/akur/docker_storage/tmp
+
 SCRIPT_DIR=$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )
 DOCKER_IMAGE_TAG="example-algorithm-prostate-cancer-biochemical-recurrence-prediction"
 

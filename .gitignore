@@ -10,6 +10,7 @@ CHIMERA-prostate-survival/example-algorithm-prostate-cancer-biochemical-recurren
 CHIMERA-prostate-survival/example-algorithm-prostate-cancer-biochemical-recurrence-prediction_2025-08-22 21-14-58.466516376 +0000 UTC.tar.gz
 CHIMERA-prostate-survival/model/ftu_model.pth
 CHIMERA-prostate-survival/model/c_index_model_old.pt
+CHIMERA-prostate-survival/model_old_v2
 
 REMINDER.md
 run_docker_job.sh
