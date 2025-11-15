@@ -40,7 +40,7 @@ OUTPUT_PATH = Path("/output")
 RESOURCE_PATH = Path("resources")
 
 TILE_DIMENSION = (448, 448)
-N_TILES = 500 #500 ## TODO: make it 2000
+N_TILES = 2000 #500 ## TODO: make it 2000
 MASK_DEPTH = 1
 IMG_DEPTH = 0
 random_seed = 23
@@ -66,6 +66,7 @@ print(f"Using device: {device}")
 def run():
     # The key is a tuple of the slugs of the input sockets
     interface_key = get_interface_key()
+    print(f"interface key: {interface_key}")
 
     # Lookup the handler for this particular set of sockets (i.e. the interface)
     handler_dict = {
@@ -1560,9 +1561,9 @@ def get_tiles_v2(img_path, img_depth, img_mask, dimension, n_tiles):
         np.array(offsets),
     )
 
-class VrichowBackbone(nn.Module):
+class VirchowBackbone(nn.Module):
     def __init__(self, img_encoder, preprocess, multi_marker):
-        super(VrichowBackbone, self).__init__()
+        super(VirchowBackbone, self).__init__()
         self.img_encoder = img_encoder
         self.preprocess = preprocess
         self.multi_marker = multi_marker
@@ -1613,6 +1614,7 @@ class Classifier(nn.Module):
         x = self.fc2(x)
         # x = self.softmax(x) # since we use CrossEntropyLoss, we do not need softmax here
         return x
+
 
 def get_model(resource_dir, device):
     model_path = f"{resource_dir}/ftu_model.pth"
